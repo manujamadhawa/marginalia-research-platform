@@ -1,0 +1,16 @@
+{
+  "name": "marginalia-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Marginalia collaborative research reading & annotation backend",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  }
+}
